@@ -1,7 +1,7 @@
-baseurl = "https://cuterebro.weburn.ru/"
+baseurl = "https://github.com/ZontikVal/ZontikVal.github.io"
 locale = "ru"
 defaultContentLanguage = "ru"
-title = "Гулкое ро"
+title = "Здесь. Читают"
 theme = "koshtyr"
 enableEmoji = true
 enableRobotsTXT = true
@@ -24,10 +24,10 @@ since = 2026
 selfHosted = true
 
 [Params.author]
-name = "Cuterebro"
+name = "Reading Here"
 website = "yourwebsite.com"
-email = "cuterebro@gmail.com"
-github = "cuterebro"
+email = "katsen@yandex.ru"
+github = "ZontikVal"
 
 [pagination]
 pagerSize = 10
